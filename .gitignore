@@ -1,0 +1,5 @@
+*.csv
+*.pkl
+knn_artifacts/
+knn_artifacts_v2/
+__pycache__/
